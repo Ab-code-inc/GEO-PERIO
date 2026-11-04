@@ -1,0 +1,4 @@
+av==19.0.2
+harmonypy==2.0.2
+pyahocorasick==2.3.1
+python-calamine==0.8.2

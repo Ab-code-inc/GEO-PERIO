@@ -1,0 +1,18 @@
+{
+  "schema": "SCIENTIFIC_EXTERNAL_REFERENCE_REQUIREMENTS_V1",
+  "files": [
+    {
+      "path": "data/reference/genesets/GENESETS_MSIGDB_ALL.tsv",
+      "bytes": 69679926,
+      "sha256": "9356a6bd75b406e5027dd4d18e9169f72979ac39eca879c7404f0985895668cb",
+      "acquisition_command": "env/py/bin/python -B code/py/acquire_broad_msigdb.py --root .",
+      "package": "msigdbr",
+      "package_version": "26.1.1",
+      "reference_version": "MSigDB 2026.1",
+      "upstream_url": "https://zenodo.org/records/18968178/files/msigdb.2026.1.zip?download=1",
+      "upstream_md5": "512ba99c6827141a9d471972b812d4ac",
+      "terms": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp",
+      "distribution": "Acquire separately from upstream"
+    }
+  ]
+}
