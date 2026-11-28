@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software as Ijaz and Osathanon and give the version used. For the associated study, cite Ijaz et al., The limits of gene-level replication in human periodontitis."
+type: software
+title: "GEO-PERIO: The limits of gene-level replication in human periodontitis"
+authors:
+  - given-names: Abdullah
+    family-names: Ijaz
+  - given-names: Thanaphum
+    family-names: Osathanon
+version: "2.0.0"
+date-released: "2026-11-28"
+repository-code: "https://github.com/Ab-code-inc/GEO-PERIO"
+url: "https://github.com/Ab-code-inc/GEO-PERIO/releases/tag/v2.0.0"
+license: MIT

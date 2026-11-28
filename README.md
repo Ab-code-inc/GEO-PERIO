@@ -19,3 +19,11 @@ runtime/py/bin/python run_study.py --runtime "$PWD/runtime" --work "$PWD/study_r
 The launcher verifies the six input archives, retrieves the recorded MSigDB reference, fits the cohort models and writes numerical results and figures under `study_results/`. The README inside the source archive gives the commands for offline execution, restarting a run and comparing independent repeats.
 
 The [input manifest](data_archives.json) lists the download URLs and SHA-256 digests. The [input dictionary](INPUT_DATA_DICTIONARY.md) describes the measurements, cohort definitions and published findings. The [figure index](FIGURE_SOURCE_MANIFEST.json) identifies the code and data table for each figure.
+
+## Journal figures
+
+[Journal figure code and source tables](Journal_figure_code_and_data.zip) reproduces the five main and ten supplementary figures at publication size. The ZIP contains the plotting scripts, figure-specific tables and run instructions.
+
+## Citation and licence
+
+The software authors are **Abdullah Ijaz and Thanaphum Osathanon**. Please cite the software as Ijaz and Osathanon, *GEO-PERIO*, version 2.0.0 (2026), and the associated study as Ijaz et al., *The limits of gene-level replication in human periodontitis*. [Citation metadata](CITATION.cff) · [Code and data reuse](CODE_REUSE.md)
