@@ -1,0 +1,822 @@
+{
+  "version": "2.0.0",
+  "archives": [
+    {
+      "name": "01_Bulk_GEO_Inputs.zip",
+      "url": "https://github.com/Ab-code-inc/GEO-PERIO/releases/download/v1.0.1/01_Bulk_GEO_Inputs.zip",
+      "sha256": "73ba37c26c6697ba38380f05abb3b66401108e858fbfaa0f5194e5010c01de4c",
+      "bytes": 1020391517,
+      "destination": "primary",
+      "members": [
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE10334/GSE10334_series_matrix.txt.gz",
+          "path": "data/geo/GSE10334/GSE10334_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE106090/GSE106090_series_matrix.txt.gz",
+          "path": "data/geo/GSE106090/GSE106090_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE109142/GSE109142_RAW.tar",
+          "path": "data/geo/GSE109142/GSE109142_RAW.tar"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE109142/GSE109142_tpm_matrix.tsv.gz",
+          "path": "data/geo/GSE109142/GSE109142_tpm_matrix.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE112366/GSE112366_series_matrix.txt.gz",
+          "path": "data/geo/GSE112366/GSE112366_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE12021/GSE12021-GPL96_series_matrix.txt.gz",
+          "path": "data/geo/GSE12021/GSE12021-GPL96_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE13355/GSE13355_series_matrix.txt.gz",
+          "path": "data/geo/GSE13355/GSE13355_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE16134/GSE16134_series_matrix.txt.gz",
+          "path": "data/geo/GSE16134/GSE16134_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE165512/GSE165512_normalized_counts.tsv.gz",
+          "path": "data/geo/GSE165512/GSE165512_normalized_counts.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171012/GSE171012_CountData_SecukinumabPsoRnaSeq_20210324.tsv.gz",
+          "path": "data/geo/GSE171012/GSE171012_CountData_SecukinumabPsoRnaSeq_20210324.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE173078/GSE173078_RAW.tar",
+          "path": "data/geo/GSE173078/GSE173078_RAW.tar"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE173078/GSE173078_counts_assembled.tsv.gz",
+          "path": "data/geo/GSE173078/GSE173078_counts_assembled.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE189022/GSE189022_All.counts.exp_mRNA_lncRNA.txt.gz",
+          "path": "data/geo/GSE189022/GSE189022_All.counts.exp_mRNA_lncRNA.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE193677/GSE193677_MSCCR_Biopsy_counts.txt.gz",
+          "path": "data/geo/GSE193677/GSE193677_MSCCR_Biopsy_counts.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE193677/GSE193677_counts_tidy.tsv.gz",
+          "path": "data/geo/GSE193677/GSE193677_counts_tidy.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE206285/GSE206285_series_matrix.txt.gz",
+          "path": "data/geo/GSE206285/GSE206285_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE212836/GSE212836_counts.matrix.txt.gz",
+          "path": "data/geo/GSE212836/GSE212836_counts.matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE221161/GSE221161_countsOut.txt.gz",
+          "path": "data/geo/GSE221161/GSE221161_countsOut.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE223328/GSE223328_series_matrix.txt.gz",
+          "path": "data/geo/GSE223328/GSE223328_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE223924/GSE223924_raw_count.csv.gz",
+          "path": "data/geo/GSE223924/GSE223924_raw_count.csv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE23586/GSE23586_series_matrix.txt.gz",
+          "path": "data/geo/GSE23586/GSE23586_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE243173/GSE243173_RawCountFile.txt.gz",
+          "path": "data/geo/GSE243173/GSE243173_RawCountFile.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE273165/GSE273165_geo_fpkm_expression.xlsx",
+          "path": "data/geo/GSE273165/GSE273165_geo_fpkm_expression.xlsx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE27993/GSE27993_series_matrix.txt.gz",
+          "path": "data/geo/GSE27993/GSE27993_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE280414/GSE280414_counts_all_genes_all_samples_RNASeq_Benezeder_2024_AGEPGPP.txt.gz",
+          "path": "data/geo/GSE280414/GSE280414_counts_all_genes_all_samples_RNASeq_Benezeder_2024_AGEPGPP.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE303468/GSE303468_gene_counts_expression.txt.gz",
+          "path": "data/geo/GSE303468/GSE303468_gene_counts_expression.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE33774/GSE33774_series_matrix.txt.gz",
+          "path": "data/geo/GSE33774/GSE33774_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE38616/GSE38616_series_matrix.txt.gz",
+          "path": "data/geo/GSE38616/GSE38616_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE54456/GSE54456_RPKM_samples.txt.gz",
+          "path": "data/geo/GSE54456/GSE54456_RPKM_samples.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE7307/GSE7307_series_matrix.txt.gz",
+          "path": "data/geo/GSE7307/GSE7307_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE75214/GSE75214_series_matrix.txt.gz",
+          "path": "data/geo/GSE75214/GSE75214_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE79705/GSE79705_series_matrix.txt.gz",
+          "path": "data/geo/GSE79705/GSE79705_series_matrix.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE89408/GSE89408_GEO_count_matrix_rename.txt.gz",
+          "path": "data/geo/GSE89408/GSE89408_GEO_count_matrix_rename.txt.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE93624/GSE93624_RAW.tar",
+          "path": "data/geo/GSE93624/GSE93624_RAW.tar"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE93624/GSE93624_rpkm_matrix.tsv.gz",
+          "path": "data/geo/GSE93624/GSE93624_rpkm_matrix.tsv.gz"
+        }
+      ]
+    },
+    {
+      "name": "02_Primary_SingleCell_Inputs.zip",
+      "url": "https://github.com/Ab-code-inc/GEO-PERIO/releases/download/v1.0.1/02_Primary_SingleCell_Inputs.zip",
+      "sha256": "fb36472af4f3b9651af66b9a395b7fa3878bb95d5f0936f872ae6c00d2d086de",
+      "bytes": 767702968,
+      "destination": "primary",
+      "members": [
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005048_GM136_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005048_GM136_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005048_GM136_genes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005048_GM136_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005048_GM136_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005048_GM136_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005049_GM143_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005049_GM143_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005049_GM143_genes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005049_GM143_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005049_GM143_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005049_GM143_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005050_GM144_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005050_GM144_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005050_GM144_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005050_GM144_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005050_GM144_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005050_GM144_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005051_GM147_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005051_GM147_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005051_GM147_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005051_GM147_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005051_GM147_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005051_GM147_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005052_GM148_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005052_GM148_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005052_GM148_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005052_GM148_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005052_GM148_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005052_GM148_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005053_GM183_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005053_GM183_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005053_GM183_genes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005053_GM183_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005053_GM183_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005053_GM183_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005054_GM184a_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005054_GM184a_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005054_GM184a_genes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005054_GM184a_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005054_GM184a_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005054_GM184a_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005055_GM238_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005055_GM238_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005055_GM238_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005055_GM238_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005055_GM238_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005055_GM238_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005056_GM241_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005056_GM241_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005056_GM241_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005056_GM241_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005056_GM241_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005056_GM241_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005057_GM242_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005057_GM242_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005057_GM242_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005057_GM242_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005057_GM242_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005057_GM242_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005058_PD134_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005058_PD134_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005058_PD134_genes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005058_PD134_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005058_PD134_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005058_PD134_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005059_PD153_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005059_PD153_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005059_PD153_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005059_PD153_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005059_PD153_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005059_PD153_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005060_PD161_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005060_PD161_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005060_PD161_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005060_PD161_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005060_PD161_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005060_PD161_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005061_PD161b_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005061_PD161b_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005061_PD161b_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005061_PD161b_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005061_PD161b_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005061_PD161b_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005062_PD164_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005062_PD164_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005062_PD164_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005062_PD164_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5005062_PD164_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5005062_PD164_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177039_GM169_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177039_GM169_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177039_GM169_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177039_GM169_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177039_GM169_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177039_GM169_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177040_GM283_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177040_GM283_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177040_GM283_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177040_GM283_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177040_GM283_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177040_GM283_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177041_GM289_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177041_GM289_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177041_GM289_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177041_GM289_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177041_GM289_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177041_GM289_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177042_PD164b_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177042_PD164b_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177042_PD164b_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177042_PD164b_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177042_PD164b_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177042_PD164b_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177043_PD164c_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177043_PD164c_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177043_PD164c_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177043_PD164c_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177043_PD164c_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177043_PD164c_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177044_PD170_barcodes.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177044_PD170_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177044_PD170_features.tsv.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177044_PD170_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE164241/gsm/GSM5177044_PD170_matrix.mtx.gz",
+          "path": "data/geo/GSE164241/gsm/GSM5177044_PD170_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/GSE171213_AllSample.counts.tsv.gz",
+          "path": "data/geo/GSE171213/GSE171213_AllSample.counts.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC1_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC1_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC1_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC1_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC1_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/HC1_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC2_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC2_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC2_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC2_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC2_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/HC2_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC3_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC3_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC3_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC3_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC3_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/HC3_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC4_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC4_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC4_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/HC4_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/HC4_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/HC4_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD1_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD1_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD1_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD1_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD1_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PD1_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD2_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD2_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD2_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD2_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD2_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PD2_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD3_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD3_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD3_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD3_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD3_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PD3_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD4_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD4_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD4_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD4_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD4_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PD4_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD5_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD5_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD5_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PD5_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PD5_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PD5_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT1_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PDT1_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT1_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PDT1_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT1_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PDT1_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT2_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PDT2_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT2_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PDT2_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT2_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PDT2_matrix.mtx"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT3_barcodes.tsv",
+          "path": "data/geo/GSE171213/mtx/PDT3_barcodes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT3_genes.tsv",
+          "path": "data/geo/GSE171213/mtx/PDT3_genes.tsv"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/geo/GSE171213/mtx/PDT3_matrix.mtx",
+          "path": "data/geo/GSE171213/mtx/PDT3_matrix.mtx"
+        }
+      ]
+    },
+    {
+      "name": "03_Additional_SingleCell_Inputs.zip",
+      "url": "https://github.com/Ab-code-inc/GEO-PERIO/releases/download/v1.0.1/03_Additional_SingleCell_Inputs.zip",
+      "sha256": "19fee554037827a5aad87c529f3eb764881c1d436ab3928e451729737f32314e",
+      "bytes": 696124036,
+      "destination": "primary",
+      "members": [
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256116_processed_ATL_01_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256116_processed_ATL_01_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256116_processed_ATL_01_features.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256116_processed_ATL_01_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256116_processed_ATL_01_matrix.mtx.gz",
+          "path": "data/sc_added/GSE266897/GSM8256116_processed_ATL_01_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256117_processed_ATL_02_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256117_processed_ATL_02_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256117_processed_ATL_02_features.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256117_processed_ATL_02_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256117_processed_ATL_02_matrix.mtx.gz",
+          "path": "data/sc_added/GSE266897/GSM8256117_processed_ATL_02_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256118_ATL_03_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256118_ATL_03_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256118_ATL_03_features.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256118_ATL_03_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256118_ATL_03_matrix.mtx.gz",
+          "path": "data/sc_added/GSE266897/GSM8256118_ATL_03_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256119_ATL_05_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256119_ATL_05_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256119_ATL_05_features.tsv.gz",
+          "path": "data/sc_added/GSE266897/GSM8256119_ATL_05_features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE266897/GSM8256119_ATL_05_matrix.mtx.gz",
+          "path": "data/sc_added/GSE266897/GSM8256119_ATL_05_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410650/N_1_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410650/N_1_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410650/N_1_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410650/N_1_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410650/N_1_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410650/N_1_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410651/N_2_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410651/N_2_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410651/N_2_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410651/N_2_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410651/N_2_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410651/N_2_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410652/N_3_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410652/N_3_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410652/N_3_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410652/N_3_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410652/N_3_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410652/N_3_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410653/PI_1_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410653/PI_1_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410653/PI_1_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410653/PI_1_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410653/PI_1_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410653/PI_1_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410654/PI_2_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410654/PI_2_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410654/PI_2_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410654/PI_2_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410654/PI_2_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410654/PI_2_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410655/PI_3_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410655/PI_3_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410655/PI_3_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410655/PI_3_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410655/PI_3_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410655/PI_3_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410656/PI_4_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410656/PI_4_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410656/PI_4_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410656/PI_4_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410656/PI_4_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410656/PI_4_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410657/PI_5_barcodes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410657/PI_5_barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410657/PI_5_genes.tsv.gz",
+          "path": "data/sc_added/GSE272774/GSM8410657/PI_5_genes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE272774/GSM8410657/PI_5_matrix.mtx.gz",
+          "path": "data/sc_added/GSE272774/GSM8410657/PI_5_matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673812_h1barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673812_h1barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673812_h1features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673812_h1features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673812_h1matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673812_h1matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673813_h2barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673813_h2barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673813_h2features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673813_h2features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673813_h2matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673813_h2matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673814_pd1barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673814_pd1barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673814_pd1features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673814_pd1features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673814_pd1matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673814_pd1matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673815_pd2barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673815_pd2barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673815_pd2features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673815_pd2features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673815_pd2matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673815_pd2matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673816_spd1barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673816_spd1barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673816_spd1features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673816_spd1features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673816_spd1matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673816_spd1matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673817_spd2barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673817_spd2barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673817_spd2features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673817_spd2features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673817_spd2matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673817_spd2matrix.mtx.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673818_spd3barcodes.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673818_spd3barcodes.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673818_spd3features.tsv.gz",
+          "path": "data/sc_added/GSE283882/GSM8673818_spd3features.tsv.gz"
+        },
+        {
+          "member": "GEO_PERIO_Reproducibility/data/sc_added/GSE283882/GSM8673818_spd3matrix.mtx.gz",
+          "path": "data/sc_added/GSE283882/GSM8673818_spd3matrix.mtx.gz"
+        }
+      ]
+    },
+    {
+      "name": "Primary_analysis_and_curated_data.zip",
+      "bytes": 83192568,
+      "sha256": "5c1fe92bd46ae7db7fc1609306111abd3734ad363291c835dda34a1db6019035",
+      "destination": "primary",
+      "url": "https://github.com/Ab-code-inc/GEO-PERIO/releases/download/v2.0.0/Primary_analysis_and_curated_data.zip"
+    },
+    {
+      "name": "periodontitis_extension_analysis.tar",
+      "bytes": 842240000,
+      "sha256": "3ad8d7d020811a988563351f9a213553ff94eda5229a437c627d6907071cb6e1",
+      "destination": "extension",
+      "url": "https://github.com/Ab-code-inc/GEO-PERIO/releases/download/v2.0.0/periodontitis_extension_analysis.tar",
+      "strip_prefix": "extension"
+    },
+    {
+      "name": "Figure_code_and_source_data.zip",
+      "bytes": 7072882,
+      "sha256": "909fe1c9585e2b6d8856795df9be601608afe65720b513db90972440d0a52387",
+      "destination": "figures",
+      "url": "https://github.com/Ab-code-inc/GEO-PERIO/releases/download/v2.0.0/Figure_code_and_source_data.zip"
+    }
+  ]
+}

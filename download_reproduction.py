@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convenience entry point for current GEO-PERIO numerical source assembly."""
+"""Assemble the archived GEO-PERIO v1.1.0 inputs. Use run_study.py for v2."""
 import argparse,json
 from pathlib import Path
 from download_reproducibility import assemble
